@@ -1,3 +1,5 @@
+# DISCONTINUATION NOTICE: THE FLIPNOTE ETA PROTODEMO WILL BE DISCONTINUED ON DECEMBER 31, 2026 AND GITHUB PROJECT AND THE GITHUB.IO HOST WILL NO LONGER AVAILABLE AFTER THE DATE. WE APOLOGIZE FOR INCONVENIENCES.
+
 # Flipnote Eta Protodemo
 Flipnote Eta Protodemo is a demo website exclusively on GitHub.io. It does not use for upload functionality. Instead, it contains for samples of Flipnote Hatena Flipnotes (Expect a few ones, where does not present in Flipnote Archive). Also, there are 2 features appeared:
 
